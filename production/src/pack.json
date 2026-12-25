@@ -1,0 +1,1729 @@
+{
+  "id": "900000222",
+  "repo": "Mercedes-Benz-W222",
+  "pack": "W222",
+  "series": 222,
+  "brand": "MB",
+  "mark": "W222",
+  "title": "Mercedes-Benz W222",
+  "note": "Mercedes-Benz W222 covers 32 configurations with in-game availability spanning 2013–2020. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W222 covers 32 configurations with in-game availability spanning 2013–2020. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 8,
+  "vehicles": {
+    "w222_s300h": {
+      "name": "Mercedes-Benz S 300 h (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 300 h (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 240",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 2.015",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 240,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        20.613,
+        53.279,
+        92.854,
+        137.71,
+        186.953,
+        240
+      ],
+      "source": {
+        "main": "c2fb0244053a523d7daa78c8",
+        "lod1": "f1abe1e87b3184060c6fefe6"
+      }
+    },
+    "w222_s350bluetec": {
+      "name": "Mercedes-Benz S 350 BlueTEC (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 350 BlueTEC (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 190",
+        "$MOVEMENT_EMPTY_WEIGHT 1.975",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "c2fb0244053a523d7daa78c8",
+        "lod1": "f1abe1e87b3184060c6fefe6"
+      }
+    },
+    "w222_s350bluetec4matic": {
+      "name": "Mercedes-Benz S 350 BlueTEC 4MATIC (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 350 BlueTEC 4MATIC (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 190",
+        "$MOVEMENT_EMPTY_WEIGHT 2.040",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "c2fb0244053a523d7daa78c8",
+        "lod1": "f1abe1e87b3184060c6fefe6"
+      }
+    },
+    "w222_s350d": {
+      "name": "Mercedes-Benz S 350 d (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 350 d (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 210",
+        "$MOVEMENT_EMPTY_WEIGHT 1.990",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "6045c5cecd09d182db124b5f",
+        "lod1": "c1ef55eb2ff3345bc5c14971"
+      }
+    },
+    "w222_s350d4matic": {
+      "name": "Mercedes-Benz S 350 d 4MATIC (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 350 d 4MATIC (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 210",
+        "$MOVEMENT_EMPTY_WEIGHT 2.050",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "6045c5cecd09d182db124b5f",
+        "lod1": "c1ef55eb2ff3345bc5c14971"
+      }
+    },
+    "w222_s4004matic": {
+      "name": "Mercedes-Benz S 400 4MATIC (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 400 4MATIC (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 245",
+        "$MOVEMENT_EMPTY_WEIGHT 2.005",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2015 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "c2fb0244053a523d7daa78c8",
+        "lod1": "f1abe1e87b3184060c6fefe6"
+      }
+    },
+    "w222_s400hybrid": {
+      "name": "Mercedes-Benz S 400 HYBRID (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 400 HYBRID (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 245",
+        "$MOVEMENT_EMPTY_WEIGHT 1.925",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "c2fb0244053a523d7daa78c8",
+        "lod1": "f1abe1e87b3184060c6fefe6"
+      }
+    },
+    "w222_s400d": {
+      "name": "Mercedes-Benz S 400 d (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 400 d (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 250",
+        "$MOVEMENT_EMPTY_WEIGHT 2.025",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "6045c5cecd09d182db124b5f",
+        "lod1": "c1ef55eb2ff3345bc5c14971"
+      }
+    },
+    "w222_s450": {
+      "name": "Mercedes-Benz S 450 (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 450 (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 270",
+        "$MOVEMENT_EMPTY_WEIGHT 1.995",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "6045c5cecd09d182db124b5f",
+        "lod1": "c1ef55eb2ff3345bc5c14971"
+      }
+    },
+    "w222_s500_2013": {
+      "name": "Mercedes-Benz S 500 (W222) [335 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 500 (W222) [335 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 335",
+        "$MOVEMENT_EMPTY_WEIGHT 2.015",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "c2fb0244053a523d7daa78c8",
+        "lod1": "f1abe1e87b3184060c6fefe6"
+      }
+    },
+    "w222_s5004matic": {
+      "name": "Mercedes-Benz S 500 4MATIC (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 500 4MATIC (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 335",
+        "$MOVEMENT_EMPTY_WEIGHT 2.070",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "c2fb0244053a523d7daa78c8",
+        "lod1": "f1abe1e87b3184060c6fefe6"
+      }
+    },
+    "w222_s500_2017": {
+      "name": "Mercedes-Benz S 500 (W222) [320 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 500 (W222) [320 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 320",
+        "$MOVEMENT_EMPTY_WEIGHT 2.025",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "6045c5cecd09d182db124b5f",
+        "lod1": "c1ef55eb2ff3345bc5c14971"
+      }
+    },
+    "w222_s560": {
+      "name": "Mercedes-Benz S 560 (W222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.54200",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.54200",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.51300",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.51300",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.53300",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.53300",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.52300",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.52300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.53000",
+        "$NAME_STR \"Mercedes-Benz S 560 (W222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 345",
+        "$MOVEMENT_EMPTY_WEIGHT 2.075",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "6045c5cecd09d182db124b5f",
+        "lod1": "c1ef55eb2ff3345bc5c14971"
+      }
+    },
+    "v222_s300h": {
+      "name": "Mercedes-Benz S 300 h (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 300 h (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 240",
+        "$MOVEMENT_POWER_KW 170",
+        "$MOVEMENT_EMPTY_WEIGHT 2.070",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 240,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        20.613,
+        53.279,
+        92.854,
+        137.71,
+        186.953,
+        240
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s350bluetec": {
+      "name": "Mercedes-Benz S 350 BlueTEC (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 350 BlueTEC (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 190",
+        "$MOVEMENT_EMPTY_WEIGHT 2.025",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s350bluetec4matic": {
+      "name": "Mercedes-Benz S 350 BlueTEC 4MATIC (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 350 BlueTEC 4MATIC (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 190",
+        "$MOVEMENT_EMPTY_WEIGHT 2.100",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s350d": {
+      "name": "Mercedes-Benz S 350 d (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 350 d (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 210",
+        "$MOVEMENT_EMPTY_WEIGHT 2.040",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s400hybrid": {
+      "name": "Mercedes-Benz S 400 HYBRID (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 400 HYBRID (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 245",
+        "$MOVEMENT_EMPTY_WEIGHT 1.980",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s400d": {
+      "name": "Mercedes-Benz S 400 d (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 400 d (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 250",
+        "$MOVEMENT_EMPTY_WEIGHT 2.080",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s400d4matic": {
+      "name": "Mercedes-Benz S 400 d 4MATIC (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 400 d 4MATIC (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 250",
+        "$MOVEMENT_EMPTY_WEIGHT 2.140",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s450": {
+      "name": "Mercedes-Benz S 450 (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 450 (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 270",
+        "$MOVEMENT_EMPTY_WEIGHT 2.050",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s500_2013": {
+      "name": "Mercedes-Benz S 500 (V222) [335 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 500 (V222) [335 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 335",
+        "$MOVEMENT_EMPTY_WEIGHT 2.070",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s5004matic": {
+      "name": "Mercedes-Benz S 500 4MATIC (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 500 4MATIC (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 335",
+        "$MOVEMENT_EMPTY_WEIGHT 2.120",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s500_2017": {
+      "name": "Mercedes-Benz S 500 (V222) [320 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 500 (V222) [320 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 320",
+        "$MOVEMENT_EMPTY_WEIGHT 2.080",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s500e": {
+      "name": "Mercedes-Benz S 500 e (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 500 e (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 325",
+        "$MOVEMENT_EMPTY_WEIGHT 2.215",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s560": {
+      "name": "Mercedes-Benz S 560 (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 560 (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 345",
+        "$MOVEMENT_EMPTY_WEIGHT 2.130",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s5604matic": {
+      "name": "Mercedes-Benz S 560 4MATIC (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 560 4MATIC (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 345",
+        "$MOVEMENT_EMPTY_WEIGHT 2.190",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s560e": {
+      "name": "Mercedes-Benz S 560 e (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 560 e (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 350",
+        "$MOVEMENT_EMPTY_WEIGHT 2.225",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2018 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "08bc817c95726258a0628abd",
+        "lod1": "0ffe0d28137c5daf851a353b"
+      }
+    },
+    "v222_s600": {
+      "name": "Mercedes-Benz S 600 (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 600 (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 390",
+        "$MOVEMENT_EMPTY_WEIGHT 2.185",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "0d23ab2408e00f69b4c6bbfa",
+        "lod1": "4d79c34455c529ccfe7aa510"
+      }
+    },
+    "v222_s63amg4matic": {
+      "name": "Mercedes-Benz S 63 AMG 4MATIC (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 63 AMG 4MATIC (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 430",
+        "$MOVEMENT_EMPTY_WEIGHT 2.045",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2013 2017",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3c6bcb226e91ed66ec0222b8",
+        "lod1": "d8be1a5342ac57f2af6e4fd1"
+      }
+    },
+    "v222_s63amg4maticplus": {
+      "name": "Mercedes-Benz S 63 AMG 4MATIC+ (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 63 AMG 4MATIC+ (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 450",
+        "$MOVEMENT_EMPTY_WEIGHT 2.070",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2017 2020",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3c6bcb226e91ed66ec0222b8",
+        "lod1": "d8be1a5342ac57f2af6e4fd1"
+      }
+    },
+    "v222_s65amg": {
+      "name": "Mercedes-Benz S 65 AMG (V222)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60500 0.66400 2.60700",
+        "$LIGHT_FORWARD -0.60500 0.66400 2.60700",
+        "$LIGHT_BLINKER 0.74644 0.68300 2.57800",
+        "$LIGHT_BLINKER -0.74644 0.68300 2.57800",
+        "$LIGHT_BACKWARD 0.61800 0.77200 -2.59800",
+        "$LIGHT_BACKWARD -0.61800 0.77200 -2.59800",
+        "$LIGHT_BLINKER 0.71700 0.79400 -2.58800",
+        "$LIGHT_BLINKER -0.71700 0.79400 -2.58800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.59500",
+        "$NAME_STR \"Mercedes-Benz S 65 AMG (V222)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 463",
+        "$MOVEMENT_EMPTY_WEIGHT 2.250",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2014 2019",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "source": {
+        "main": "3c6bcb226e91ed66ec0222b8",
+        "lod1": "d8be1a5342ac57f2af6e4fd1"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "eae8de",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "7": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "8": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "9": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "10": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "11": {
+      "rgb": "eae8de",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    }
+  }
+}
