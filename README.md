@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W222](previewimage.png)
 
+## History
+
+Mercedes-Benz introduced the **W222 S-Class** in 2013. One of the most striking changes became apparent after dark. Nearly 500 LEDs illuminated the road, cabin, luggage compartment and exterior of the car, allowing Mercedes-Benz to dispense with conventional incandescent bulbs throughout the vehicle.
+
+On models equipped with Magic Body Control, a stereo camera behind the windscreen scanned the road ahead. The suspension could prepare for an uneven surface before the front wheels reached it. In the long-wheelbase cars, the attention given to ride comfort extended to reclining rear seats designed for passengers travelling with a chauffeur.
+
+The 2017 revision brought a straight-six petrol engine back to the S-Class. In the S 500, a 48-volt electrical system powered an integrated starter-generator and an electric auxiliary compressor. The generation also encompassed plug-in hybrids, six-cylinder diesels and the V12-powered S 600 and S 65 AMG.
+
 ## Installation
 
 1. [Download 900000222.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W222/raw/refs/heads/main/production/900000222.zip).
