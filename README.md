@@ -14,8 +14,8 @@ The 2017 revision brought a straight-six petrol engine back to the S-Class. In t
 
 ## Installation
 
-1. [Download 900000222.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W222/raw/refs/heads/main/production/900000222.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000222.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W222/raw/refs/heads/main/production/900000222.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000222/workshopconfig.ini`.
 
 ## Vehicles
